@@ -1,5 +1,9 @@
 # Salt & Spice Grand Prix 🌶🧂
 
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/houten001/salt-spice-grand-prix/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/houten001/salt-spice-grand-prix/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 A complete, original kart racer set on Hormuz Island — red beaches, salt
 caves and rainbow valleys — that plays **offline in a desktop browser**
 from static files. Open `game/index.html`: no network requests, no CDN,
